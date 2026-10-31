@@ -1,0 +1,21 @@
+{
+  "status": "applied_to_dev",
+  "dev_project": "mvkxafzywzuohnbqjqmo",
+  "prod_project_untouched": "pydwxyxvnkytelbapbsk",
+  "github_published": false,
+  "branch": "feat/rag-corpus-20261031",
+  "files": {
+    "README.md": "bea3b55e1827f97d32fc14dd7a3e08ecbb730d1e55365b17f601d98d67d5e6c5",
+    "prepare.py": "625410f5c428aa1eb4ef563a18372c2fce8ae1011d98b7bdd141012907b91031",
+    "local_embedding_server.py": "df5a0adaaf9bf4e1323c1497b0ff69151e9086f16d0058f0e534af2835de40f3",
+    "patch.json": "37eed6176eee5737ce4741bfb3295e3cd5d1bc0aaab40c24a9abdc078f7ffe3d",
+    "embedding_references.json": "9242d2a955c7c4f1b6cf77ff1cd8a515e67d9e007ff939cb15f499bfe6b92969",
+    "test_results.json": "9e3c70bf7f60ed8b80f3bc0149c351402d3909027d7c5745c11a1f3a9ba15e44",
+    "corpus_changes.diff": "b0689e97a428b80475a7fbb20753cdcaa8843c6860516780835adb911c8bed0c",
+    "backup/before_rows.json": "b85001b5a6b641d17a07afaec595541841203d909122ec866c43254cd6e766fb",
+    "backup/before_rows_20261031_preapply.json": "92076870a39ada6e9212c0b1b9a2adfd50a2e5b7f9fafbd5873a051440661189",
+    "backup/preapply_metrics.json": "d95a11c3ad85d8505e2ba5950462ab29eda86de1048e365bdb5fcad526cce874",
+    "rollback/20261031142541_rollback.sql": "2bce3ce56bb27f839a7758e9eeae15a2bb4d814a88864d26b112eece8f7e799c",
+    "supabase/migrations/20261031142541_refresh_rag_corpus_verified_20261031.sql": "0005eda0fdb4399b12225189a94ee4bdade675d3d4efca19863e06d3e4f978bb"
+  }
+}
