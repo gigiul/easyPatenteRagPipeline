@@ -181,3 +181,16 @@ Il parametro `--input` resta disponibile, ma non permette di aggirare il control
 Il runtime Edge è gestito in `easyPatente/supabase/functions/`; questo repository è la fonte canonica degli strumenti e degli snapshot offline. Il processo di rilascio conserva separati utenti e cache runtime, e promuove i contenuti da Dev a Prod solo dopo i controlli.
 
 Lo snapshot v4 è stato confrontato con Dev e Prod: 568 righe complete del corpus e 204 associazioni, con gli stessi ID, embedding e metadati. I bundle Edge corrispondenti sono allineati nei due ambienti. La differenza pgvector Dev 0.8.0 / Prod 0.8.2 è accettata e documentata; snapshot e controlli sono raccolti sul branch development.
+
+## Branch e ambienti
+
+Questo repository usa `main` come riferimento stabile. I branch di lavoro sono
+brevi (`feat/*`, `fix/*`) e vengono eliminati dopo il merge. Non serve un branch
+permanente `development`: il repository non condivide branch o deploy con
+`easyPatente`.
+
+Gli ambienti Supabase Dev e Prod vengono scelti esplicitamente dagli strumenti
+tramite configurazione e project ref. Un merge su `main` non importa dati né
+carica immagini in Prod. La promozione dei contenuti resta un rilascio verificato
+Dev → snapshot → Prod. Il flusso dei tre repository è documentato nel progetto
+principale, `easyPatente/doc/REPOSITORY_WORKFLOW.md`.
