@@ -6,24 +6,31 @@ nella tabella manual_chunks di Supabase.
 """
 
 import argparse
+import hashlib
 import json
 import os
 import sys
 from pathlib import Path
 
-from supabase import create_client, Client
 from tqdm import tqdm
 
 def main():
     parser = argparse.ArgumentParser(description="Carica i chunk embedded su Supabase")
-    parser.add_argument("--input", required=True, help="File JSON di input (es. manual_chunks_embedded.json)")
+    pipeline_root = Path(__file__).resolve().parents[1]
+    parser.add_argument("--manifest", default=str(pipeline_root / "data/approved_release.json"), help="Manifest dello snapshot approvato")
+    parser.add_argument("--input", help="JSON da caricare: deve corrispondere al manifest approvato")
     parser.add_argument("--supabase-url", help="URL di Supabase (se non impostato usa SUPABASE_URL env var)")
     parser.add_argument("--supabase-key", help="Service Key di Supabase (se non impostato usa SUPABASE_SERVICE_KEY env var)")
     parser.add_argument("--dry-run", action="store_true", help="Simula l'inserimento senza scrivere nel DB")
     parser.add_argument("--batch-size", type=int, default=100, help="Dimensione dei batch per l'inserimento")
     args = parser.parse_args()
 
-    input_path = Path(args.input)
+    manifest_path = Path(args.manifest)
+    if not manifest_path.is_file():
+        parser.error("Manifest approvato mancante: non caricare gli export storici.")
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    expected = manifest["manual_chunks"]
+    input_path = Path(args.input) if args.input else pipeline_root / expected["file"]
     if not input_path.exists():
         print(f"❌ File di input non trovato: {input_path}")
         sys.exit(1)
@@ -31,13 +38,18 @@ def main():
     url = args.supabase_url or os.environ.get("SUPABASE_URL")
     key = args.supabase_key or os.environ.get("SUPABASE_SERVICE_KEY")
 
-    if not url or not key:
-        print("❌ Supabase URL o Key mancanti. Passali via argomenti o variabili d'ambiente.")
-        sys.exit(1)
-
     print(f"Caricamento dati da {input_path}...")
     with open(input_path, 'r', encoding='utf-8') as f:
         chunks = json.load(f)
+
+    if hashlib.sha256(input_path.read_bytes()).hexdigest() != expected["sha256"] or len(chunks) != expected["count"]:
+        parser.error("Snapshot diverso dalla release approvata: upload rifiutato prima di contattare il database.")
+    dimensions = manifest["embedding_dimensions"]
+    import math
+    for row in chunks:
+        vector = json.loads(row["embedding"]) if isinstance(row["embedding"], str) else row["embedding"]
+        if len(vector) != dimensions or not all(math.isfinite(x) for x in vector):
+            parser.error("Embedding non valido nello snapshot approvato.")
 
     if not chunks:
         print("Nessun chunk da caricare.")
@@ -52,6 +64,11 @@ def main():
     if args.dry_run:
         print("✅ Dry-run completato (nessuna operazione sul DB). Dati pronti per l'inserimento.")
         sys.exit(0)
+
+    if not url or not key:
+        parser.error("Supabase URL o Key mancanti.")
+
+    from supabase import create_client, Client
 
     supabase: Client = create_client(url, key)
     
