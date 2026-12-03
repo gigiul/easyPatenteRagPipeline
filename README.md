@@ -180,7 +180,7 @@ Il parametro `--input` resta disponibile, ma non permette di aggirare il control
 
 Il runtime Edge è gestito in `easyPatente/supabase/functions/`; questo repository è la fonte canonica degli strumenti e degli snapshot offline. Il processo di rilascio conserva separati utenti e cache runtime, e promuove i contenuti da Dev a Prod solo dopo i controlli.
 
-Lo snapshot v4 è stato confrontato con Dev e Prod: 568 righe complete del corpus e 204 associazioni, con gli stessi ID, embedding e metadati. I bundle Edge corrispondenti sono allineati nei due ambienti. La differenza pgvector Dev 0.8.0 / Prod 0.8.2 è accettata e documentata; snapshot e controlli sono raccolti sul branch development.
+Lo snapshot v4 è stato confrontato con Dev e Prod: 568 righe complete del corpus e 204 associazioni, con gli stessi ID, embedding e metadati. I bundle Edge corrispondenti sono allineati nei due ambienti. La differenza pgvector Dev 0.8.0 / Prod 0.8.2 è accettata e documentata; snapshot e controlli sono raccolti sul branch main.
 
 ## Branch e ambienti
 
