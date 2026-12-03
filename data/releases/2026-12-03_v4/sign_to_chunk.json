@@ -1,0 +1,1430 @@
+[
+  {
+    "chunk_id": "v1/cap-02/sez-36/001",
+    "keywords": null,
+    "sign_name": "Aeromobili",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-10/sez-19/001",
+    "keywords": null,
+    "sign_name": "Agente con le braccia aperte verso l osservatore",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-31/001",
+    "keywords": null,
+    "sign_name": "ALT",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-28/001",
+    "keywords": null,
+    "sign_name": "ALT - Dogana",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-31/001",
+    "keywords": null,
+    "sign_name": "ALT - Polizia",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-26/001",
+    "keywords": null,
+    "sign_name": "Animali domestici vaganti",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-27/001",
+    "keywords": null,
+    "sign_name": "Animali selvatici vaganti",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-60/001",
+    "keywords": null,
+    "sign_name": "Area attrezzata con impianti di scarico",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-57/001",
+    "keywords": null,
+    "sign_name": "Area di campeggio e sosta per caravan",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-35/001",
+    "keywords": null,
+    "sign_name": "Area di parcheggio riservata a persone invalide",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-53/001",
+    "keywords": null,
+    "sign_name": "Assistenza meccanica",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-16/001",
+    "keywords": null,
+    "sign_name": "Attraversamento ciclabile",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-01/sez-11/001",
+    "keywords": null,
+    "sign_name": "Attraversamento pedonale",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-18/001",
+    "keywords": null,
+    "sign_name": "Attraversamento pedonale in striscia",
+    "created_at": "2026-09-28T07:44:01.089436+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-14/001",
+    "keywords": null,
+    "sign_name": "Attraversamento tranviario",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-28/001",
+    "keywords": null,
+    "sign_name": "Autocarri in rallentamento",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-21/001",
+    "keywords": null,
+    "sign_name": "Autostrada",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-25/001",
+    "keywords": null,
+    "sign_name": "Bambini",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-23/001",
+    "keywords": null,
+    "sign_name": "Banchina pericolosa",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-33/001",
+    "keywords": null,
+    "sign_name": "Caduta massi da destra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-17/001",
+    "keywords": null,
+    "sign_name": "Catene da neve obbligatorie",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-61/001",
+    "keywords": null,
+    "sign_name": "Comando polizia stradale",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-29/001",
+    "keywords": null,
+    "sign_name": "Confine di Stato con Paese dell'Unione Europea",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-10/001",
+    "keywords": null,
+    "sign_name": "Confluenza da destra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-08/sez-03/001",
+    "keywords": null,
+    "sign_name": "Cono",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-08/sez-03/001",
+    "keywords": null,
+    "sign_name": "Cono di segnalazione",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-49/001",
+    "keywords": null,
+    "sign_name": "Corsia riservata agli autobus",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-47/001",
+    "keywords": null,
+    "sign_name": "Corsia vietata agli autocarri oltre 3,5 t",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-11/001",
+    "keywords": null,
+    "sign_name": "Croce di S. Andrea doppia",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-11/001",
+    "keywords": null,
+    "sign_name": "Croce di S. Andrea semplice",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-04/001",
+    "keywords": null,
+    "sign_name": "Cunetta",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-05/001",
+    "keywords": null,
+    "sign_name": "Curva pericolosa a destra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-06/001",
+    "keywords": null,
+    "sign_name": "Curva pericolosa a sinistra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-02/001",
+    "keywords": null,
+    "sign_name": "Dare precedenza",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-14/001",
+    "keywords": null,
+    "sign_name": "Dare precedenza nei sensi unici alternati",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-08/sez-04/001",
+    "keywords": null,
+    "sign_name": "Delineatore",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-08/sez-08/001",
+    "keywords": null,
+    "sign_name": "Delineatore di curva",
+    "created_at": "2026-09-28T07:44:01.089436+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-08/sez-10/001",
+    "keywords": null,
+    "sign_name": "Delineatore per incrocio a T",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-08/sez-04/001",
+    "keywords": null,
+    "sign_name": "Delineatori di margine",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-04/001",
+    "keywords": null,
+    "sign_name": "Direzione obbligatoria a destra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-02/001",
+    "keywords": null,
+    "sign_name": "Direzione obbligatoria a diritto",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-03/001",
+    "keywords": null,
+    "sign_name": "Direzione obbligatoria a sinistra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-08/001",
+    "keywords": null,
+    "sign_name": "Direzioni consentite destra e sinistra",
+    "created_at": "2026-09-28T07:25:43.622957+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-09/001",
+    "keywords": null,
+    "sign_name": "Direzioni consentite diritto e destra",
+    "created_at": "2026-09-28T07:25:43.622957+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-10/001",
+    "keywords": null,
+    "sign_name": "Direzioni consentite diritto e sinistra",
+    "created_at": "2026-09-28T07:25:43.622957+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-12/001",
+    "keywords": null,
+    "sign_name": "Diritto di precedenza",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-15/001",
+    "keywords": null,
+    "sign_name": "Diritto di precedenza nei sensi unici alternati",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-17/001",
+    "keywords": null,
+    "sign_name": "Discesa pericolosa",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-09/001",
+    "keywords": null,
+    "sign_name": "Distanziamento minimo obbligatorio",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-38/001",
+    "keywords": null,
+    "sign_name": "Divieto di fermata",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-12/001",
+    "keywords": null,
+    "sign_name": "Divieto di segnalazioni acustiche",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-05/001",
+    "keywords": null,
+    "sign_name": "Divieto di sorpasso",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-33/001",
+    "keywords": null,
+    "sign_name": "Divieto di sosta",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-02/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-19/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito agli autobus",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-20/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito agli autocarri oltre 3,5 t",
+    "created_at": "2026-09-28T07:44:01.089436+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-23/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito ai trattori",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-14/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito ai veicoli a braccia",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-22/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito ai veicoli a motore trainanti un rimorchio",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-25/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito ai veicoli che trasportano esplosivi e/o prodotti facilmente infiammabili",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-25/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito ai veicoli che trasportano materiale infiammabile",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-26/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito ai veicoli che trasportano prodotti che possono contaminare l'acqua",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-28/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito ai veicoli con altezza superiore a 3,50 metri",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-31/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito ai veicoli con massa per asse superiore a 2,5 t",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-29/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito ai veicoli di lunghezza superiore a 10 m",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-12/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito nella fascia oraria dei giorni lavorativi",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-23/001",
+    "keywords": null,
+    "sign_name": "Divieto di transito per le macchine agricole",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-07/001",
+    "keywords": null,
+    "sign_name": "Doppia curva, la prima a destra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-08/001",
+    "keywords": null,
+    "sign_name": "Doppia curva, la prima a sinistra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-09/001",
+    "keywords": null,
+    "sign_name": "Doppia striscia continua",
+    "created_at": "2026-09-28T07:46:52.196457+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-28/001",
+    "keywords": null,
+    "sign_name": "Doppio senso di circolazione",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-03/001",
+    "keywords": null,
+    "sign_name": "Dosso",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-14/001",
+    "keywords": null,
+    "sign_name": "Eccetto autobus",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-02/001",
+    "keywords": null,
+    "sign_name": "Fermarsi e dare precedenza",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-10/001",
+    "keywords": null,
+    "sign_name": "Fine centro abitato",
+    "created_at": "2026-09-28T07:44:01.089436+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-13/001",
+    "keywords": null,
+    "sign_name": "Fine del diritto di precedenza",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-05/001",
+    "keywords": null,
+    "sign_name": "Fine divieto di sorpasso",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-11/001",
+    "keywords": null,
+    "sign_name": "Fine limite massimo di velocità",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-16/001",
+    "keywords": null,
+    "sign_name": "Fine limite minimo di velocità",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-18/001",
+    "keywords": null,
+    "sign_name": "Fine percorso pedonale",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-25/001",
+    "keywords": null,
+    "sign_name": "Fine percorso pedonale e ciclabile",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-27/001",
+    "keywords": null,
+    "sign_name": "Fine percorso riservato agli animali da soma e da sella",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-27/001",
+    "keywords": null,
+    "sign_name": "Fine percorso riservato ai cavalli",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-21/001",
+    "keywords": null,
+    "sign_name": "Fine pista ciclabile",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-37/001",
+    "keywords": null,
+    "sign_name": "Forte vento laterale",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-24/001",
+    "keywords": null,
+    "sign_name": "Frecce direzionali",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-18/001",
+    "keywords": null,
+    "sign_name": "Freccia indicatrice di corsia",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-33/001",
+    "keywords": null,
+    "sign_name": "Informazioni turistico alberghiere",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-09/001",
+    "keywords": null,
+    "sign_name": "Inizio centro abitato",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-43/001",
+    "keywords": null,
+    "sign_name": "Inizio galleria",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-28/001",
+    "keywords": null,
+    "sign_name": "Inizio strada extraurbana principale",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-12/001",
+    "keywords": null,
+    "sign_name": "Intersezione a T con diritto di precedenza",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-07/001",
+    "keywords": null,
+    "sign_name": "Intersezione con diritto di precedenza",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-06/001",
+    "keywords": null,
+    "sign_name": "Intersezione con precedenza a destra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-29/001",
+    "keywords": null,
+    "sign_name": "Inversione di marcia",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-20/001",
+    "keywords": null,
+    "sign_name": "Itinerario internazionale",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-07/sez-02/001",
+    "keywords": null,
+    "sign_name": "Lavori in corso",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-27/001",
+    "keywords": null,
+    "sign_name": "Limitazione di larghezza",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-30/001",
+    "keywords": null,
+    "sign_name": "Limite di massa a pieno carico 7 t",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-31/001",
+    "keywords": null,
+    "sign_name": "Limite di massa sull'asse 2,5 t",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-28/001",
+    "keywords": null,
+    "sign_name": "Limite massimo di altezza",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-10/001",
+    "keywords": null,
+    "sign_name": "Limite massimo di velocità",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-15/001",
+    "keywords": null,
+    "sign_name": "Limite minimo di velocità",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-25/001",
+    "keywords": null,
+    "sign_name": "Macchine operatrici in movimento",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-22/001",
+    "keywords": null,
+    "sign_name": "Macchine sgombraneve in funzione",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-01/sez-02/001",
+    "keywords": null,
+    "sign_name": "Materiale instabile su strada",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-31/001",
+    "keywords": null,
+    "sign_name": "Numero del tornante",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-11/001",
+    "keywords": null,
+    "sign_name": "Orario festivo",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-12/001",
+    "keywords": null,
+    "sign_name": "Orario giorni lavorativi",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-32/001",
+    "keywords": null,
+    "sign_name": "Ospedale",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-13/001",
+    "keywords": null,
+    "sign_name": "Pannelli distanziometrici",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-07/001",
+    "keywords": null,
+    "sign_name": "Pannello chilometrico autostradale",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-29/001",
+    "keywords": null,
+    "sign_name": "Pannello integrativo di rimozione del veicolo",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-14/001",
+    "keywords": null,
+    "sign_name": "Pannello integrativo: eccetto autobus",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-25/001",
+    "keywords": null,
+    "sign_name": "Pannello integrativo: escavatori in azione",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-39/001",
+    "keywords": null,
+    "sign_name": "Parcheggio",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-13/001",
+    "keywords": null,
+    "sign_name": "Passaggi consentiti",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-01/sez-14/001",
+    "keywords": null,
+    "sign_name": "Passaggio a livello con barriere",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-10/001",
+    "keywords": null,
+    "sign_name": "Passaggio a livello senza barriere",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-12/001",
+    "keywords": null,
+    "sign_name": "Passaggio obbligatorio a destra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-11/001",
+    "keywords": null,
+    "sign_name": "Passaggio obbligatorio a sinistra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-34/001",
+    "keywords": null,
+    "sign_name": "Passo carrabile",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-18/001",
+    "keywords": null,
+    "sign_name": "Percorso pedonale",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-24/001",
+    "keywords": null,
+    "sign_name": "Percorso pedonale e ciclabile",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-26/001",
+    "keywords": null,
+    "sign_name": "Percorso riservato agli animali",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-23/001",
+    "keywords": null,
+    "sign_name": "Pericolo di allagamento",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-39/001",
+    "keywords": null,
+    "sign_name": "Pericolo generico",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-20/001",
+    "keywords": null,
+    "sign_name": "Pista ciclabile",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-22/001",
+    "keywords": null,
+    "sign_name": "Pista ciclabile contigua al marciapiede",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-22/001",
+    "keywords": null,
+    "sign_name": "Ponte mobile",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-44/001",
+    "keywords": null,
+    "sign_name": "Ponte, viadotto o cavalcavia",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-24/001",
+    "keywords": null,
+    "sign_name": "Possibilità di formazione di code",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-30/001",
+    "keywords": null,
+    "sign_name": "Preavviso di confine di Stato con Paese dell'Unione Europea",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-04/001",
+    "keywords": null,
+    "sign_name": "Preavviso di diramazione",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-04/002",
+    "keywords": null,
+    "sign_name": "Preavviso di diramazione urbana",
+    "created_at": "2026-09-28T07:46:52.196457+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-05/001",
+    "keywords": null,
+    "sign_name": "Preavviso di direzione obbligatoria a destra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-07/001",
+    "keywords": null,
+    "sign_name": "Preavviso di direzione obbligatoria a sinistra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-03/sez-02/001",
+    "keywords": null,
+    "sign_name": "Preavviso di fermarsi e dare precedenza",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PRECEDENZA"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-40/001",
+    "keywords": null,
+    "sign_name": "Preavviso di strada senza uscita",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-21/001",
+    "keywords": null,
+    "sign_name": "Presenza di binari di manovra",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-31/001",
+    "keywords": null,
+    "sign_name": "Pronto soccorso",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-32/001",
+    "keywords": null,
+    "sign_name": "Pulizia meccanica della strada",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-37/001",
+    "keywords": null,
+    "sign_name": "Regolazione della sosta",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-19/001",
+    "keywords": null,
+    "sign_name": "Restringimento della carreggiata",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-07/sez-08/001",
+    "keywords": null,
+    "sign_name": "Restringimento della carreggiata per lavori in corso",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-55/001",
+    "keywords": null,
+    "sign_name": "Rifornimento",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-05/sez-14/001",
+    "keywords": null,
+    "sign_name": "Rotatoria",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-18/001",
+    "keywords": null,
+    "sign_name": "Salita ripida",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-36/001",
+    "keywords": null,
+    "sign_name": "Scuolabus",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-19/001",
+    "keywords": null,
+    "sign_name": "Segnale di conferma autostradale",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-07/sez-06/001",
+    "keywords": null,
+    "sign_name": "Segnale di deviazione",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-07/sez-04/001",
+    "keywords": null,
+    "sign_name": "Segnale di deviazione per autocarri",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-32/001",
+    "keywords": null,
+    "sign_name": "Segnale di direzione per ospedale",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-21/001",
+    "keywords": null,
+    "sign_name": "Segnale di numero autostrada",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-06/001",
+    "keywords": null,
+    "sign_name": "Segnale di preselezione",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-01/sez-14/001",
+    "keywords": null,
+    "sign_name": "Segnaletica di passaggio a livello",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-10/sez-01/001",
+    "keywords": null,
+    "sign_name": "Segnali del vigile",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "OBBLIGO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-34/001",
+    "keywords": null,
+    "sign_name": "Semaforo",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-10/sez-13/001",
+    "keywords": null,
+    "sign_name": "Semaforo di onda verde",
+    "created_at": "2026-09-28T07:44:01.089436+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-03/001",
+    "keywords": null,
+    "sign_name": "Senso unico frontale",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-02/001",
+    "keywords": null,
+    "sign_name": "Senso unico parallelo",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-04/001",
+    "keywords": null,
+    "sign_name": "Senso vietato",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-22/001",
+    "keywords": null,
+    "sign_name": "Sgombraneve in azione",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-38/001",
+    "keywords": null,
+    "sign_name": "SOS",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-59/001",
+    "keywords": null,
+    "sign_name": "Sosta riservata ai taxi",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-23/001",
+    "keywords": null,
+    "sign_name": "Strada comunale",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-02/001",
+    "keywords": null,
+    "sign_name": "Strada deformata",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-26/001",
+    "keywords": null,
+    "sign_name": "Strada ghiacciata",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-42/001",
+    "keywords": null,
+    "sign_name": "Strada riservata ai veicoli a motore",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-24/001",
+    "keywords": null,
+    "sign_name": "Strada sdrucciolevole",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-24/001",
+    "keywords": null,
+    "sign_name": "Strada sdrucciolevole in caso di pioggia",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-39/001",
+    "keywords": null,
+    "sign_name": "Strada senza uscita",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-22/001",
+    "keywords": null,
+    "sign_name": "Strada statale",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-21/001",
+    "keywords": null,
+    "sign_name": "Strettoia asimmetrica a destra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-20/001",
+    "keywords": null,
+    "sign_name": "Strettoia asimmetrica a sinistra",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-19/001",
+    "keywords": null,
+    "sign_name": "Strettoia simmetrica",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-14/001",
+    "keywords": null,
+    "sign_name": "Strisce di guida",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-15/001",
+    "keywords": null,
+    "sign_name": "Strisce di guida sulle intersezioni",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-26/001",
+    "keywords": null,
+    "sign_name": "Strisce per fermate autobus e filobus",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-03/001",
+    "keywords": null,
+    "sign_name": "Striscia bianca continua",
+    "created_at": "2026-09-28T07:44:01.089436+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-04/001",
+    "keywords": null,
+    "sign_name": "Striscia bianca discontinua",
+    "created_at": "2026-09-28T07:44:01.089436+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-13/001",
+    "keywords": null,
+    "sign_name": "Striscia bianca laterale discontinua",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-20/001",
+    "keywords": null,
+    "sign_name": "Striscia di arresto",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-11/sez-20/001",
+    "keywords": null,
+    "sign_name": "Striscia trasversale di arresto",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-45/001",
+    "keywords": null,
+    "sign_name": "Svolta a sinistra indiretta",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-54/001",
+    "keywords": null,
+    "sign_name": "Telefono",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-18/001",
+    "keywords": null,
+    "sign_name": "Transito vietato agli autoveicoli",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-17/001",
+    "keywords": null,
+    "sign_name": "Transito vietato ai motocicli",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-13/001",
+    "keywords": null,
+    "sign_name": "Transito vietato ai pedoni",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-13/001",
+    "keywords": null,
+    "sign_name": "Transito vietato ai pedoni e alle biciclette",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-15/001",
+    "keywords": null,
+    "sign_name": "Transito vietato ai veicoli a trazione animale",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-26/001",
+    "keywords": null,
+    "sign_name": "Transito vietato ai veicoli che trasportano prodotti suscettibili di contaminare l'acqua",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-16/001",
+    "keywords": null,
+    "sign_name": "Transito vietato alle biciclette",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-16/sez-06/001",
+    "keywords": null,
+    "sign_name": "Tratti alternati gialli e neri",
+    "created_at": "2026-09-28T07:49:13.757721+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-47/001",
+    "keywords": null,
+    "sign_name": "Uso corsie",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-50/001",
+    "keywords": null,
+    "sign_name": "Variazione corsie disponibili",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-09/sez-20/001",
+    "keywords": null,
+    "sign_name": "Veicoli incidentati sulla carreggiata",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "TEMPORANEO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-41/001",
+    "keywords": null,
+    "sign_name": "Velocità consigliata",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-04/sez-32/001",
+    "keywords": null,
+    "sign_name": "Via libera",
+    "created_at": "2026-09-24T19:23:19.901969+00:00",
+    "sign_category": "DIVIETO"
+  },
+  {
+    "chunk_id": "v1/cap-10/sez-19/001",
+    "keywords": null,
+    "sign_name": "Vigile con braccia ad angolo retto",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-10/sez-19/001",
+    "keywords": null,
+    "sign_name": "Vigile con braccia aperte",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-10/sez-16/001",
+    "keywords": null,
+    "sign_name": "Vigile con braccio alzato",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "INDICAZIONE"
+  },
+  {
+    "chunk_id": "v1/cap-02/sez-36/001",
+    "keywords": null,
+    "sign_name": "Volo a bassa quota di aeroplani",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "PERICOLO"
+  },
+  {
+    "chunk_id": "v1/cap-06/sez-25/001",
+    "keywords": null,
+    "sign_name": "Zona a traffico limitato",
+    "created_at": "2026-09-28T11:10:22.140613+00:00",
+    "sign_category": "DIVIETO"
+  }
+]
