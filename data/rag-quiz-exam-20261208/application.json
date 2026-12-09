@@ -1,0 +1,26 @@
+{
+  "status": "applied_to_dev",
+  "dev_project": "mvkxafzywzuohnbqjqmo",
+  "prod_unchanged": true,
+  "applied_at": "2026-12-08T18:33:17.396245+00:00",
+  "migration": "20261208174645_add_rag_quiz_strategies_exam_2026.sql",
+  "migration_sha256": "0205773d73b7991542dfb8c698304c593d4ac36334677cda0f3627441b3b5e8b",
+  "metrics": {
+    "chunks": 590,
+    "full_md5": "8ea08f9205bd8d5487932a67f14349b8",
+    "max_dim": 768,
+    "min_dim": 768,
+    "null_vectors": 0
+  },
+  "protected_unchanged": {
+    "explanations": 1022,
+    "questions": 9000,
+    "retrieval_rpc_hash": "7dc92ea97510ba415af2d972b663259c",
+    "sign_hash": "2943f371b073c30e1edbe5576a02388f",
+    "sign_mappings": 204,
+    "translation_hash": "84859bcad72bdf2d5dcaf4270d82ab97",
+    "translations": 18000
+  },
+  "prod_sha256": "4d6002ae22074f84bb062117403887fdfa96344693e1e219fdedff10cc15f453",
+  "migration_history": "registered"
+}

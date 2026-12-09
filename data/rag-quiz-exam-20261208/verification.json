@@ -1,0 +1,20 @@
+{
+  "dev_count": 590,
+  "prod_count": 568,
+  "base_568_unchanged": true,
+  "prod_unchanged": true,
+  "dev_sha256": "fb1f0ec60be7565e3b10f3a0a9c76ef1d47361afc958cc67c61aa504e6701731",
+  "base_sha256": "4d6002ae22074f84bb062117403887fdfa96344693e1e219fdedff10cc15f453",
+  "prod_sha256": "4d6002ae22074f84bb062117403887fdfa96344693e1e219fdedff10cc15f453",
+  "protected_unchanged": {
+    "explanations": 1022,
+    "questions": 9000,
+    "retrieval_rpc_hash": "7dc92ea97510ba415af2d972b663259c",
+    "sign_hash": "2943f371b073c30e1edbe5576a02388f",
+    "sign_mappings": 204,
+    "translation_hash": "84859bcad72bdf2d5dcaf4270d82ab97",
+    "translations": 18000
+  },
+  "retrieval_cases_passed": 19,
+  "snapshot_sha256": "b6cd19918d1162ffd8068658b289f2515c31f62cf738989824366e4da07d4454"
+}

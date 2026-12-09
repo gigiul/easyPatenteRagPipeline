@@ -1,0 +1,11 @@
+{
+  "complete": false,
+  "completed_pairs": 1,
+  "planned_pairs": 4,
+  "failed_case": "hours_2026",
+  "failed_environment": "prod",
+  "last_error": "model_provider_http_503_after_bounded_retries",
+  "earlier_error": "model_transport_timeout",
+  "scope": "controlled replay only; no authenticated Edge call or database write",
+  "manual_app_comparison": "pending_user_review"
+}

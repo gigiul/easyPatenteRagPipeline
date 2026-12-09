@@ -1,0 +1,37 @@
+{
+  "mode": "controlled_replay_not_edge_e2e",
+  "temperature": 0,
+  "history": [],
+  "system_prompt_source": "easyPatente/supabase/functions/chat/index.ts",
+  "checked_at": "2026-12-08T18:43:37.227279+00:00",
+  "cases": [
+    {
+      "id": "private_theory",
+      "question": "Come mi iscrivo da privatista all’esame di teoria per la patente B?",
+      "prod": {
+        "answer": "Per iscriversi all'esame di teoria come privatista, è necessario rivolgersi all'Ufficio Motorizzazione Civile della propria provincia.\n\nLa procedura prevede:\n- Presentazione della domanda di ammissione agli esami.\n- Consegna di un certificato medico in corso di validità.\n- Presentazione di un documento di identità e foto formato tessera.\n- Pagamento dei versamenti previsti tramite i bollettini specifici.\n\nUna volta completata la pratica e depositata la documentazione, verrà fissata la data per l'esame di teoria.",
+        "model": "gemma-4-31b-it",
+        "chunk_ids": [
+          "v1/cap-29/sez-01/001",
+          "v1/cap-23/sez-04/001",
+          "v1/cap-23/sez-16/001",
+          "v1/cap-23/sez-05/001",
+          "v1/cap-23/sez-13/001"
+        ]
+      },
+      "dev": {
+        "answer": "Per iscriverti come privatista all'esame di teoria della patente B, devi seguire questi passaggi:\n\n- Individua l'Ufficio Motorizzazione Civile (UMC) competente per il tuo territorio e consulta la sua pagina ufficiale per conoscere le modalità di invio della documentazione (online, sportello o moduli dedicati).\n- Presenta la domanda di conseguimento utilizzando il modello TT2112.\n- Allega i documenti richiesti: copia del documento d'identità, codice fiscale o tessera sanitaria, ricevuta del pagamento e certificato di visita psicofisica (valido tre mesi se rilasciato da medico monocratico o sei mesi se dalla Commissione medica locale).\n\nTieni presente che l'iscrizione alla pratica e la prenotazione della seduta d'esame sono due passaggi distinti. Una volta completata la procedura, conserva l'identificativo della pratica e la convocazione.",
+        "model": "gemma-4-31b-it",
+        "chunk_ids": [
+          "v1/procedure/choose-route/001",
+          "v1/procedure/book-theory/001",
+          "v1/procedure/practice-vehicle/001",
+          "v1/procedure/private-practice/001",
+          "v1/procedure/documents/001"
+        ]
+      }
+    }
+  ],
+  "system_prompt_sha256": "601c36a36c09295f127c807e70fd65f5b0118199bf59aa2fa4f47963116ed4d6",
+  "retrieval_sha256": "ff87973e45dc03f39696483fb82e0b1617f4a020c7d5108131a3d8bbeb320238"
+}

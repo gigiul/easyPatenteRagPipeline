@@ -1,0 +1,212 @@
+{
+  "yt_words": {
+    "title": "Le parole particolari",
+    "url": "https://www.youtube.com/watch?v=k04iF-GivvY",
+    "kind": "youtube",
+    "verified_at": "2026-12-08",
+    "channel": "Guidare Oggi - Andrea Brusadin",
+    "captions": "auto-generated",
+    "segments": [
+      "00:26–01:24",
+      "01:35–05:34"
+    ],
+    "decision": "Tecniche di studio e limiti degli indizi; esclusi conteggi e promesse assolute del vecchio listato.",
+    "transcript_sha256": "0c053ed883bd77e448ee25a6c3dfd225587b0c5cfa0561e5a8c02653f0dc0980"
+  },
+  "yt_counterexamples": {
+    "title": "Il trucco più famoso del quiz patente è SBAGLIATO | Le parole che tradiscono",
+    "url": "https://www.youtube.com/watch?v=5u5c5bbVc8k",
+    "kind": "youtube",
+    "verified_at": "2026-12-08",
+    "channel": "Quiz Patente Subito",
+    "captions": "auto-generated",
+    "segments": [
+      "00:40–01:07",
+      "05:10–09:45"
+    ],
+    "decision": "Usato per distinguere indizi da regole e consigli da obblighi; percentuali non importate.",
+    "transcript_sha256": "fb0141030fc7f7e46aeb2e4f139ef3b516cf8245a356e2513503fd64d26e1bcc"
+  },
+  "yt_mnemonic": {
+    "title": "Esame Patente Facile ep.1. Tutti i trucchi per affrontare i quiz. La Magica Filastrocca",
+    "url": "https://www.youtube.com/watch?v=ffqwrlwqyj8",
+    "kind": "youtube",
+    "verified_at": "2026-12-08",
+    "channel": "App Quiz Patente",
+    "captions": "auto-generated",
+    "segments": [
+      "00:21–01:39",
+      "08:00–08:16"
+    ],
+    "decision": "Si descrive il metodo mnemonico senza copiare la filastrocca e senza adottare la promessa di verità automatica.",
+    "transcript_sha256": "52a21f477a423b7ba989ce0783a93f96a9def2d274f213a075783c4df3a5fe3d"
+  },
+  "yt_examples": {
+    "title": "27 domande ufficiali - Le parole speciali per non sbagliare le risposte",
+    "url": "https://www.youtube.com/watch?v=mmirR0S7dVE",
+    "kind": "youtube",
+    "verified_at": "2026-12-08",
+    "channel": "Guidare Oggi - Andrea Brusadin",
+    "captions": "auto-generated",
+    "segments": [
+      "02:39–03:05",
+      "04:59–05:54",
+      "11:36–12:42"
+    ],
+    "decision": "Esempi su condizioni ed eccezioni. Esclusi primo soccorso e generalizzazioni tecniche non verificate.",
+    "transcript_sha256": "9645b1dc77afd21d4394eb162babdf1ec8e0a396767065d31f1741b339edc456"
+  },
+  "yt_intersections": {
+    "title": "Gli incroci dei quiz: come risolverli",
+    "url": "https://www.youtube.com/watch?v=3tDo_P79GE8",
+    "kind": "youtube",
+    "verified_at": "2026-12-08",
+    "channel": "Guidare Oggi - Andrea Brusadin",
+    "captions": "auto-generated",
+    "segments": [
+      "00:36–01:30",
+      "03:34–05:20",
+      "05:20–08:21"
+    ],
+    "decision": "Metodo di lettura delle traiettorie; escluse scorciatoie universali come ordine orario e precedenza assoluta del tram.",
+    "transcript_sha256": "dd72af8ca9ccbc4a8ac1101e3fa214486dc42f1ca846f77e115918b241985c3f"
+  },
+  "yt_difficult_2026": {
+    "title": "I quiz-patente più difficili del 2026 #23",
+    "url": "https://www.youtube.com/watch?v=09-PSMt1Kd8",
+    "kind": "youtube",
+    "verified_at": "2026-12-08",
+    "channel": "Guidare Oggi - Andrea Brusadin",
+    "captions": "auto-generated",
+    "segments": [
+      "01:54–02:39",
+      "03:19–04:23",
+      "04:54–05:25"
+    ],
+    "decision": "Usato per leggere segnale, soggetto e condizioni. Escluse affermazioni assolute su ribaltamento e giubbotto.",
+    "transcript_sha256": "9844e338de8fa67a961b24d680d6eb913c4d294aa9d7f415de4a9ba26af34706"
+  },
+  "mit_b": {
+    "title": "Conseguimento patente B",
+    "url": "https://www.mit.gov.it/conseguimento-patente-b",
+    "kind": "official_service",
+    "verified_at": "2026-12-08",
+    "published_modified": "2025-11-13"
+  },
+  "mit_delegate": {
+    "title": "Presentazione domanda tramite delega",
+    "url": "https://www.mit.gov.it/node/2977",
+    "kind": "official_service",
+    "verified_at": "2026-12-08"
+  },
+  "mit_foreign": {
+    "title": "Documenti aggiuntivi per cittadini extracomunitari",
+    "url": "https://www.mit.gov.it/node/2978",
+    "kind": "official_service",
+    "verified_at": "2026-12-08"
+  },
+  "mit_residence": {
+    "title": "Residenza anagrafica o normale",
+    "url": "https://www.mit.gov.it/node/6810",
+    "kind": "official_service",
+    "verified_at": "2026-12-08"
+  },
+  "umc_finder": {
+    "title": "Ricerca uffici della Motorizzazione",
+    "url": "https://www.ilportaledellautomobilista.it/gms/ricerca/$N/$N",
+    "kind": "official_service",
+    "verified_at": "2026-12-08"
+  },
+  "umc_pistoia_2026": {
+    "title": "Istruzioni conseguimento patente privatisti - UMC Pistoia",
+    "url": "https://www.ilportaledellautomobilista.it/gms/dettaglioavviso.downloadallegato%3Adownload/265019/ISTRUZIONI%240020PER%240020CONSEGUIMENTO%240020PATENTE%240020privatisti.pdf",
+    "kind": "official_local",
+    "verified_at": "2026-12-08",
+    "published_modified": "2026-09-01",
+    "scope": "Pistoia: le modalità locali non diventano istruzioni nazionali."
+  },
+  "umc_massa_2026": {
+    "title": "Conseguimenti info e modulistica - Massa Carrara",
+    "url": "https://www.ilportaledellautomobilista.it/gms/dettaglionormativa.downloadallegato%3Adownload/267001/CONSEGUIMENTI%240020INFO%240020E%240020MODULISTICA%24002011-2026.pdf",
+    "kind": "official_local",
+    "verified_at": "2026-12-08",
+    "published_modified": "2026-11",
+    "scope": "Massa Carrara; usato per il controllo delle lingue e delle istruzioni locali aggiornate."
+  },
+  "official_quiz": {
+    "title": "Listati quiz patenti AB in italiano, francese e tedesco",
+    "url": "https://www.ilportaledellautomobilista.it/web/portale-automobilista/listati-quiz-patenti",
+    "kind": "official_service",
+    "verified_at": "2026-12-08",
+    "published_modified": "2026-10-30"
+  },
+  "circular_38460": {
+    "title": "Circolare MIT 38460 del 14 dicembre 2021: nuovo esame teorico",
+    "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2021-12/circolare_protocollo_%2038460_del_14-12-2021.pdf",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08"
+  },
+  "dm_294": {
+    "title": "DM 294 del 17 novembre 2025, pubblicato sul sito MIT il 7 gennaio 2026",
+    "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2026-01/Decreto%20ministeriale%20n.%20294%20del%2017.11.2025.pdf",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08",
+    "scope": "Articoli 3, 4 e 6: efficacia subordinata al decreto applicativo e data del foglio rosa."
+  },
+  "circular_28819": {
+    "title": "Circolare MIT 28819 del 19 settembre 2019: procedure patente B",
+    "url": "https://www.mit.gov.it/nfsmitgov/files/media/normativa/2019-09/Circolare_protocollo_28819_del_19-09-2019.pdf",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08",
+    "scope": "Veicolo, organizzazione della prova ed esoneri; i vecchi termini sono superati dagli artt.121/122 vigenti."
+  },
+  "cds_121": {
+    "title": "Codice della strada, articolo 121",
+    "url": "https://www.aci.it/fileadmin/cds/art-121.php",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08"
+  },
+  "cds_122": {
+    "title": "Codice della strada, articolo 122",
+    "url": "https://www.aci.it/fileadmin/cds/art-122.php",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08"
+  },
+  "cds_123": {
+    "title": "Codice della strada, articolo 123",
+    "url": "https://www.aci.it/fileadmin/cds/art-123.php",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08"
+  },
+  "cds_145": {
+    "title": "Codice della strada, articolo 145",
+    "url": "https://www.aci.it/fileadmin/cds/art-145.php",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08"
+  },
+  "dm_2012": {
+    "title": "DM 20 aprile 2012, esercitazioni obbligatorie alla guida",
+    "url": "https://mit.gov.it/nfsmitgov/files/media/normativa/2024-01/Decreto_Ministeriale_20-04-2012_all_1.pdf",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08",
+    "scope": "Regime precedente, letto insieme alla transizione del DM 294/2025."
+  },
+  "cds_41": {
+    "title": "Codice della strada, articolo 41",
+    "url": "https://www.aci.it/fileadmin/cds/art-41.php",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08"
+  },
+  "cds_148": {
+    "title": "Codice della strada, articolo 148",
+    "url": "https://www.aci.it/fileadmin/cds/art-148.php",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08"
+  },
+  "cds_154": {
+    "title": "Codice della strada, articolo 154",
+    "url": "https://www.aci.it/fileadmin/cds/art-154.php",
+    "kind": "official_legal_text",
+    "verified_at": "2026-12-08"
+  }
+}

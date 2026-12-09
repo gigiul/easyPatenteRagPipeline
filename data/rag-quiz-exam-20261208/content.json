@@ -1,0 +1,484 @@
+[
+  {
+    "slug": "study/method",
+    "kind": "study_tip",
+    "section": "Studiare per argomento e ripassare gli errori",
+    "text": "Per risolvere più rapidamente i quiz della patente B, prima studia una regola, poi esercitati sulle domande dello stesso argomento e rileggi gli errori spiegandone il motivo. Passa quindi a schede complete. Le parole ricorrenti possono aiutare a notare un passaggio, ma non sostituiscono la comprensione. Non esiste un numero di ore o di schede che garantisca la promozione: controlla se sai giustificare la risposta anche quando cambia la formulazione.",
+    "keywords": [
+      "metodo",
+      "studio",
+      "quiz",
+      "errori",
+      "ripasso",
+      "argomento",
+      "trucco"
+    ],
+    "sources": [
+      "yt_words"
+    ],
+    "article_ref": []
+  },
+  {
+    "slug": "study/absolute-words",
+    "kind": "study_tip",
+    "section": "Sempre, mai, solo: indizi, non risposte automatiche",
+    "text": "Le parole sempre, mai, soltanto, unicamente, esclusivamente e in ogni caso restringono o rendono assoluta una frase. Cerca la condizione che potrebbe smentirla, invece di segnare automaticamente Falso. I conteggi presentati nei video riguardano il loro listato e la loro data: non garantiscono la risposta alle varianti dell’app o a un listato successivo. Anche una frase assoluta può essere vera. La regola e le eccezioni del caso concreto prevalgono sulla parola isolata.",
+    "keywords": [
+      "sempre",
+      "mai",
+      "solo",
+      "soltanto",
+      "unicamente",
+      "esclusivamente",
+      "falso",
+      "vero",
+      "parole chiave",
+      "trucchi"
+    ],
+    "sources": [
+      "yt_words",
+      "yt_counterexamples"
+    ],
+    "article_ref": []
+  },
+  {
+    "slug": "study/advice-obligation",
+    "kind": "study_tip",
+    "section": "È consigliabile non significa sempre Falso",
+    "text": "Nei quiz, consigliabile, opportuno, può e deve non sono sinonimi. Verifica se l’azione descritta è un consiglio oppure un obbligo nelle condizioni indicate. Chiamare facoltativo un obbligo può rendere falsa la frase; descrivere una precauzione utile può invece essere corretto. Non usare la scorciatoia “consigliabile uguale falso”. Individua soggetto, azione e circostanze, poi confrontali con la norma. Le statistiche di un video sono indizi di studio, non regole del Codice.",
+    "keywords": [
+      "consigliabile",
+      "opportuno",
+      "facoltativo",
+      "obbligatorio",
+      "può",
+      "deve",
+      "trucco",
+      "vero",
+      "falso"
+    ],
+    "sources": [
+      "yt_counterexamples"
+    ],
+    "article_ref": []
+  },
+  {
+    "slug": "study/mnemonics",
+    "kind": "study_tip",
+    "section": "Filastrocche e parole amiche: come usarle senza sbagliare",
+    "text": "Alcuni video propongono filastrocche per ricordare parole frequenti nelle risposte vere. Una filastrocca è un promemoria personale, non una proprietà della lingua o una garanzia sull’esame. Associa ogni parola a un esempio e alla relativa spiegazione; prova poi una frase diversa, con una negazione o una condizione aggiunta. Se il significato cambia, rivaluta la risposta. Non trasferire al corpus attuale le promesse “cento domande tutte vere” di un video storico.",
+    "keywords": [
+      "filastrocca",
+      "parole amiche",
+      "memoria",
+      "mnemonica",
+      "richiede",
+      "potrebbe",
+      "sedile",
+      "vero"
+    ],
+    "sources": [
+      "yt_mnemonic"
+    ],
+    "article_ref": []
+  },
+  {
+    "slug": "study/conditions",
+    "kind": "study_tip",
+    "section": "In ogni caso e ogni volta: controllare le eccezioni",
+    "text": "Le espressioni in ogni caso, ogni volta e qualsiasi chiedono di valutare tutte le situazioni comprese nella frase. Il giallo fisso non impone una frenata pericolosa quando non ci si può arrestare in sicurezza; questo spiega perché un “in ogni caso” può essere sbagliato. Esistono però affermazioni vere con espressioni assolute, come l’obbligo di segnalare la svolta. Non memorizzare soltanto la risposta: cerca esattamente la circostanza che rende vera o falsa l’affermazione.",
+    "keywords": [
+      "in ogni caso",
+      "ogni volta",
+      "qualsiasi",
+      "eccezioni",
+      "condizioni",
+      "giallo",
+      "svolta"
+    ],
+    "sources": [
+      "yt_examples",
+      "cds_41",
+      "cds_154"
+    ],
+    "article_ref": [
+      "41",
+      "154"
+    ]
+  },
+  {
+    "slug": "study/sufficient-condition",
+    "kind": "study_tip",
+    "section": "Una condizione favorevole non autorizza da sola la manovra",
+    "text": "Nei quiz di sorpasso e inversione, distinguere una condizione necessaria da una sufficiente evita molti errori. L’assenza di un divieto di sorpasso non basta: occorrono anche visibilità e condizioni di sicurezza. Una linea tratteggiata non consente l’inversione con scarsa visibilità. Quando leggi “basta”, “unicamente” o “anche se”, chiediti quale altro requisito stia venendo eliminato. La frase è falsa se presenta un solo requisito come autorizzazione completa ignorando gli altri richiesti.",
+    "keywords": [
+      "sorpasso",
+      "inversione",
+      "basta",
+      "anche se",
+      "unicamente",
+      "visibilità",
+      "condizione necessaria"
+    ],
+    "sources": [
+      "yt_examples",
+      "cds_148",
+      "cds_154"
+    ],
+    "article_ref": [
+      "148",
+      "154"
+    ]
+  },
+  {
+    "slug": "study/intersections",
+    "kind": "study_tip",
+    "section": "Metodo per gli incroci: segnali, traiettorie e conflitti",
+    "text": "Per risolvere un incrocio, individua prima eventuali agenti, semafori e segnali di precedenza; poi segui la traiettoria indicata per ogni veicolo. Negli incroci non diversamente regolati valuta la precedenza a destra rispetto all’intera manovra, non soltanto alla posizione iniziale sul foglio. Dopo ogni passaggio rivaluta i conflitti rimasti. Non applicare un ordine orario universale: svolte e traiettorie possono cambiare la soluzione. Se manca la figura, non inventare lettere o un ordine di transito.",
+    "keywords": [
+      "incrocio",
+      "incroci",
+      "precedenza",
+      "ordine",
+      "traiettorie",
+      "destra libera",
+      "trucco",
+      "figura mancante"
+    ],
+    "sources": [
+      "yt_intersections",
+      "cds_145"
+    ],
+    "article_ref": [
+      "145"
+    ]
+  },
+  {
+    "slug": "study/tram",
+    "kind": "study_tip",
+    "section": "Tram, strada principale e passaggi contemporanei negli incroci",
+    "text": "Nel metodo degli incroci controlla se una strada ha priorità e se il tram è assoggettato a un segnale negativo di precedenza. Il tram non passa sempre per primo senza eccezioni: i veicoli su rotaia devono rispettare tali segnali. Due veicoli possono passare contemporaneamente quando le traiettorie e le precedenze lo consentono. Non confondere “A passa prima di B” con “A passa da solo”: valuta la relazione richiesta dalla domanda sulla figura effettiva.",
+    "keywords": [
+      "tram",
+      "incroci",
+      "precedenza",
+      "contemporaneamente",
+      "prima",
+      "dopo",
+      "segnali negativi"
+    ],
+    "sources": [
+      "yt_intersections",
+      "cds_145"
+    ],
+    "article_ref": [
+      "145"
+    ]
+  },
+  {
+    "slug": "study/sign-verbs",
+    "kind": "study_tip",
+    "section": "Preavvisa e indica: il verbo può cambiare la risposta",
+    "text": "Per i quiz sui segnali, identifica prima la figura e poi il verbo della domanda. Preavvisare un pericolo non equivale a indicarne il punto preciso. Un segnale triangolare che preannuncia un attraversamento pedonale e quello che individua l’attraversamento hanno funzioni diverse. Non decidere dalla sola parola “attraversamento” e non attribuire automaticamente 150 metri a qualunque segnale: posizione, tipo di strada e pannelli vanno considerati. Senza immagine o descrizione sufficiente, chiedi il segnale prima di rispondere.",
+    "keywords": [
+      "preavvisa",
+      "indica",
+      "in corrispondenza",
+      "segnali simili",
+      "attraversamento pedonale",
+      "figura"
+    ],
+    "sources": [
+      "yt_difficult_2026"
+    ],
+    "article_ref": []
+  },
+  {
+    "slug": "study/subject-and-qualifiers",
+    "kind": "study_tip",
+    "section": "Leggere soggetto, quantità e condizioni senza fermarsi a metà",
+    "text": "Una frase può sembrare corretta finché non compare il suo ultimo dettaglio. Nei divieti controlla a quali veicoli si riferisce il segnale: massa e destinazione al trasporto di cose non sono intercambiabili. Nelle frasi tecniche valuta separatamente le parti collegate da “e” o “anche”: aggiungere un effetto sbagliato rende falsa l’intera affermazione. Rileggi inoltre se una precedenza in rotatoria è descritta come sempre valida oppure dipendente dalla segnaletica. Non rispondere dopo aver riconosciuto solo l’argomento.",
+    "keywords": [
+      "soggetto",
+      "condizioni",
+      "anche",
+      "e",
+      "veicolo",
+      "massa",
+      "rotatoria",
+      "domande difficili",
+      "leggere"
+    ],
+    "sources": [
+      "yt_difficult_2026"
+    ],
+    "article_ref": []
+  },
+  {
+    "slug": "procedure/choose-route",
+    "kind": "exam_procedure",
+    "section": "Iscriversi alla patente B: privatista, autoscuola e agenzia",
+    "text": "Per conseguire la patente B puoi gestire la pratica come privatista presso l’Ufficio Motorizzazione Civile oppure affidarti a un’autoscuola. L’esame resta quello previsto dalla normativa; cambia chi ti assiste nella preparazione e nella pratica. Un’agenzia di pratiche auto può offrire assistenza amministrativa nei limiti del servizio e della delega: non equivale automaticamente a un’autoscuola abilitata a svolgere le guide. Chiedi chi presenta la domanda, chi prenota gli esami e quali lezioni, veicolo e tariffe sono compresi.",
+    "keywords": [
+      "iscrizione",
+      "iscriversi",
+      "privatista",
+      "autoscuola",
+      "agenzia",
+      "patente B",
+      "pratica"
+    ],
+    "sources": [
+      "mit_delegate",
+      "cds_123"
+    ],
+    "article_ref": [
+      "123"
+    ]
+  },
+  {
+    "slug": "procedure/documents",
+    "kind": "exam_procedure",
+    "section": "Documenti per la domanda TT2112 della patente B",
+    "text": "La domanda di conseguimento della patente B usa il modello TT2112. Prepara documento d’identità e copia, codice fiscale o tessera sanitaria, ricevuta della visita psicofisica e pagamento previsto. La ricevuta medica richiesta deve rientrare nei termini indicati dal MIT: tre mesi per medico monocratico, sei per Commissione medica locale. Chiedi all’UMC la lista aggiornata di copie e fotografie. Il solo certificato anamnestico del medico di famiglia non sostituisce la visita di idoneità richiesta.",
+    "keywords": [
+      "TT2112",
+      "documenti",
+      "iscrizione",
+      "visita medica",
+      "certificato anamnestico",
+      "codice fiscale"
+    ],
+    "sources": [
+      "mit_b",
+      "umc_pistoia_2026"
+    ],
+    "article_ref": []
+  },
+  {
+    "slug": "procedure/fees",
+    "kind": "exam_procedure",
+    "section": "Pagamenti PagoPA per teoria e pratica: costi amministrativi",
+    "text": "Verifica del 08/12/2026 sulla scheda MIT: per la domanda è indicata la tariffa PagoPA N067, con diritti di 26,40 euro e bollo di 16 euro. Alla prenotazione della pratica compare N019, bollo di 16 euro. Questi importi non sono il costo totale della patente: visita, commissioni di pagamento e servizi dell’autoscuola sono separati. Esistono tariffe territoriali specifiche; prima di pagare controlla l’ufficio competente e la tariffa proposta dal portale PagoPA.",
+    "keywords": [
+      "costo",
+      "costi",
+      "pagamenti",
+      "PagoPA",
+      "N067",
+      "N019",
+      "bollo",
+      "tariffe",
+      "privatista"
+    ],
+    "sources": [
+      "mit_b"
+    ],
+    "article_ref": []
+  },
+  {
+    "slug": "procedure/book-theory",
+    "kind": "exam_procedure",
+    "section": "Come prenotare la teoria da privatista",
+    "text": "Come privatista individua l’UMC competente, leggi la sua pagina ufficiale e presenta la domanda completa secondo le modalità locali. L’iscrizione alla pratica e la prenotazione della seduta d’esame sono passaggi distinti: conserva identificativo della pratica e convocazione. Alcuni uffici usano appuntamenti online o invio documenti; altri sportelli o moduli dedicati. Non esiste una singola email o un calendario nazionale valido per tutti. Le istruzioni UMC del 2026 confermano procedure locali differenti: chiedi all’ufficio prima di inviare la documentazione.",
+    "keywords": [
+      "prenotare",
+      "prenotazione",
+      "teoria",
+      "privatista",
+      "motorizzazione",
+      "UMC",
+      "appuntamento",
+      "email"
+    ],
+    "sources": [
+      "umc_pistoia_2026",
+      "umc_massa_2026",
+      "umc_finder"
+    ],
+    "article_ref": []
+  },
+  {
+    "slug": "procedure/theory-deadlines",
+    "kind": "exam_procedure",
+    "section": "Tentativi e scadenza per superare la teoria",
+    "text": "Per il conseguimento ordinario della patente B la teoria deve essere superata entro sei mesi dalla presentazione della domanda; nel periodo sono consentite al massimo due prove. Non contare i sei mesi dalla prima lezione o dalla prima bocciatura. L’autoscuola non modifica questi termini. Dopo due esiti negativi o la scadenza bisogna verificare con l’UMC la nuova domanda e i relativi adempimenti. Chi possiede già A1, A2, A o B1 può rientrare nei casi di esonero dalla teoria per la B.",
+    "keywords": [
+      "teoria",
+      "due tentativi",
+      "2 prove",
+      "sei mesi",
+      "6 mesi",
+      "scadenza",
+      "bocciatura",
+      "esonero"
+    ],
+    "sources": [
+      "cds_122",
+      "circular_28819"
+    ],
+    "article_ref": [
+      "122"
+    ]
+  },
+  {
+    "slug": "procedure/theory-format",
+    "kind": "exam_procedure",
+    "section": "Esame di teoria patente B: formato, lingue e supporti",
+    "text": "La prova ordinaria della patente B prevede 30 affermazioni Vero/Falso in 20 minuti e si supera con non più di 3 errori. Il listato ufficiale AB è pubblicato in italiano, francese e tedesco: le traduzioni spagnole dell’app sono un aiuto allo studio, non la promessa di un esame in spagnolo. Per diagnosi DSA la circolare MIT conferma 40 minuti e file audio; altri supporti richiedono i requisiti e la richiesta previsti dall’UMC. Informati prima della prenotazione, senza presumere un diritto al tempo aggiuntivo dalla sola lingua parlata.",
+    "keywords": [
+      "esame",
+      "teoria",
+      "30 domande",
+      "20 minuti",
+      "3 errori",
+      "lingua",
+      "spagnolo",
+      "DSA",
+      "audio"
+    ],
+    "sources": [
+      "circular_38460",
+      "official_quiz",
+      "umc_massa_2026"
+    ],
+    "article_ref": []
+  },
+  {
+    "slug": "procedure/practice-deadlines",
+    "kind": "exam_procedure",
+    "section": "Foglio rosa e prenotazione dell’esame pratico",
+    "text": "Dopo il superamento della teoria viene rilasciata l’autorizzazione a esercitarsi, detta foglio rosa. La validità è di dodici mesi; la prova pratica non si può sostenere prima che sia trascorso un mese dal rilascio, e sono consentite al massimo tre prove entro la validità. Per questo la scheda MIT descrive tre prove negli undici mesi successivi al primo mese. Non aggiungere undici mesi alla scadenza del foglio rosa. Concorda per tempo con UMC e soggetto che fornisce formazione e veicolo la prenotazione e gli attestati necessari.",
+    "keywords": [
+      "foglio rosa",
+      "validità",
+      "12 mesi",
+      "11 mesi",
+      "tre tentativi",
+      "3 prove",
+      "esame pratico",
+      "prenotazione"
+    ],
+    "sources": [
+      "cds_121",
+      "cds_122"
+    ],
+    "article_ref": [
+      "121",
+      "122"
+    ]
+  },
+  {
+    "slug": "procedure/mandatory-hours",
+    "kind": "exam_procedure",
+    "section": "Guide obbligatorie nel 2026: distinguere regime vigente e nuovo decreto",
+    "text": "Anche chi prepara la teoria da privatista deve assolvere le guide obbligatorie previste per la patente B. Il regime del DM 20 aprile 2012 prevede almeno sei ore con istruttore di autoscuola. Il DM 294 del 17/11/2025, pubblicato dal MIT nel gennaio 2026, disciplina invece otto ore: due su uso sicuro del veicolo, tre urbane, due autostradali o extraurbane e una notturna. Attenzione: l’articolo 6 lega l’efficacia al decreto dirigenziale applicativo della piattaforma e alla data di rilascio del foglio rosa; per quelli precedenti resta il regime del 2012. Non dire che otto ore siano già obbligatorie per chiunque dal 1 gennaio 2026. Prima di pianificare chiedi all’UMC o all’autoscuola quale regime si applica al tuo foglio rosa.",
+    "keywords": [
+      "guide obbligatorie",
+      "sei ore",
+      "6 ore",
+      "otto ore",
+      "8 ore",
+      "2026",
+      "DM 294",
+      "decreto attuativo",
+      "privatista"
+    ],
+    "sources": [
+      "dm_294",
+      "dm_2012"
+    ],
+    "article_ref": [
+      "122",
+      "DM 294/2025 art. 6"
+    ]
+  },
+  {
+    "slug": "procedure/private-practice",
+    "kind": "exam_procedure",
+    "section": "Esercitarsi privatamente: accompagnatore e formazione obbligatoria",
+    "text": "Prepararsi da privatista non consente di guidare da soli un’automobile con il foglio rosa. Per le esercitazioni B l’articolo 122 richiede a fianco un accompagnatore in funzione di istruttore, fino a 65 anni, con patente valida della stessa categoria conseguita da almeno dieci anni oppure della categoria superiore. Occorre il contrassegno P e vanno rispettati limiti e condizioni applicabili. L’accompagnatore privato non certifica le ore obbligatorie di autoscuola. Il nuovo DM 294 collega anche la certificazione preventiva al regime applicativo: verifica data del foglio rosa e disposizioni transitorie prima di iniziare le esercitazioni private.",
+    "keywords": [
+      "privatista",
+      "guidare da solo",
+      "accompagnatore",
+      "65 anni",
+      "10 anni",
+      "P",
+      "esercitazioni",
+      "certificazione"
+    ],
+    "sources": [
+      "cds_122",
+      "dm_294"
+    ],
+    "article_ref": [
+      "122",
+      "DM 294/2025 art. 6"
+    ]
+  },
+  {
+    "slug": "procedure/practice-vehicle",
+    "kind": "exam_procedure",
+    "section": "Veicolo e organizzazione della prova pratica da privatista",
+    "text": "Per l’esame pratico B non basta presentarsi con una normale auto di famiglia. Il MIT richiede un veicolo della categoria idonea, capace di almeno 100 km/h e con doppi comandi; sono previste specifiche regole per disponibilità del mezzo e istruttore. Anche il candidato privatista deve organizzare un veicolo ammesso, normalmente tramite autoscuola o fornitore autorizzato alle condizioni previste. Chiedi in anticipo chi mette a disposizione auto e istruttore e chi cura la prenotazione: il bollo dell’esame non include questi servizi.",
+    "keywords": [
+      "esame pratico",
+      "privatista",
+      "veicolo",
+      "auto propria",
+      "doppi comandi",
+      "istruttore",
+      "100 km/h",
+      "autoscuola"
+    ],
+    "sources": [
+      "circular_28819"
+    ],
+    "article_ref": [
+      "121"
+    ]
+  },
+  {
+    "slug": "procedure/practice-phases",
+    "kind": "exam_procedure",
+    "section": "Come prepararsi alle fasi dell’esame pratico B",
+    "text": "La prova pratica comprende preparazione e controlli di sicurezza, manovre e comportamento nel traffico. Con l’istruttore esercitati a spiegare e controllare il veicolo che userai, a compiere le manovre richieste e a circolare rispettando segnaletica, precedenze e utenti vulnerabili. Prima della seduta controlla convocazione, documento d’identità, foglio rosa e attestazioni richieste. Una sequenza memorizzata di parcheggi o una lista di “errori che l’esaminatore perdona” non garantisce l’esito: la prova valuta capacità e comportamenti in sicurezza.",
+    "keywords": [
+      "esame pratico",
+      "fasi",
+      "controlli",
+      "manovre",
+      "traffico",
+      "documenti",
+      "parcheggio",
+      "sicurezza"
+    ],
+    "sources": [
+      "circular_28819"
+    ],
+    "article_ref": [
+      "121"
+    ]
+  },
+  {
+    "slug": "procedure/foreign-residence",
+    "kind": "exam_procedure",
+    "section": "Cittadini stranieri: residenza e documenti aggiuntivi",
+    "text": "Per chiedere la patente in Italia servono i requisiti di residenza previsti: la pagina MIT distingue residenza in Italia e residenza normale per cittadini UE/SEE, con il riferimento di 185 giorni annui e i casi particolari indicati. Per cittadini extracomunitari sono richiesti documenti di soggiorno oltre alla normale pratica; per rinnovo o primo rilascio in corso sono previste ricevute e documenti specifici. Non affermare che cittadinanza straniera o permesso in rinnovo impediscano automaticamente l’iscrizione: fai controllare il caso e i documenti aggiornati dall’UMC.",
+    "keywords": [
+      "stranieri",
+      "extracomunitari",
+      "residenza",
+      "185 giorni",
+      "permesso soggiorno",
+      "rinnovo",
+      "iscrizione"
+    ],
+    "sources": [
+      "mit_foreign",
+      "mit_residence"
+    ],
+    "article_ref": []
+  }
+]

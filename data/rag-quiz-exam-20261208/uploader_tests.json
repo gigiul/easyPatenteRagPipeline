@@ -1,0 +1,13 @@
+{
+  "initial_dev_only_policy": {
+    "prod_target_refused_before_network": "pass",
+    "historical": true
+  },
+  "promoted_release_policy": {
+    "manifest_targets": [
+      "Dev",
+      "Prod"
+    ],
+    "unapproved_target_refused_before_network": "pass"
+  }
+}

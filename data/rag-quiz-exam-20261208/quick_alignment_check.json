@@ -1,0 +1,92 @@
+{
+  "checked_at": "2026-12-08T22:29:16.185563+00:00",
+  "scope": "Core content row hashes and Storage filename/size/ETag/MIME inventory; no download SHA256 of image bytes, no user data or deployed Edge bundle comparison",
+  "dev": {
+    "categories": {
+      "count": 48,
+      "hash": "a35ac5757c10b47d25f3dac48f0dba79"
+    },
+    "category_translations": {
+      "count": 144,
+      "hash": "82a57b41c68ac390be163f929d18618c"
+    },
+    "images": {
+      "count": 1432,
+      "hash": "49bb5df3ec4aea88911b6eb8c13863a6"
+    },
+    "missing_images": 0,
+    "module_links": {
+      "count": 9000,
+      "hash": "81ce350703ee14757a71b811f4f04768"
+    },
+    "modules": {
+      "count": 300,
+      "hash": "08bef00c0e49e6744091cee41966eb81"
+    },
+    "pgvector_version": "0.8.2",
+    "question_translations": {
+      "count": 18000,
+      "hash": "84859bcad72bdf2d5dcaf4270d82ab97"
+    },
+    "questions": {
+      "count": 9000,
+      "hash": "11dbe4c0ddf794869a20584aa2a3d8cf"
+    },
+    "sign_mappings": {
+      "count": 204,
+      "hash": "24d859a7a3e22f4161cec5c99172480f"
+    }
+  },
+  "prod": {
+    "categories": {
+      "count": 48,
+      "hash": "a35ac5757c10b47d25f3dac48f0dba79"
+    },
+    "category_translations": {
+      "count": 144,
+      "hash": "82a57b41c68ac390be163f929d18618c"
+    },
+    "images": {
+      "count": 1432,
+      "hash": "060557ddd153e316fd43aadc3e8dc40c"
+    },
+    "missing_images": 0,
+    "module_links": {
+      "count": 9000,
+      "hash": "81ce350703ee14757a71b811f4f04768"
+    },
+    "modules": {
+      "count": 300,
+      "hash": "08bef00c0e49e6744091cee41966eb81"
+    },
+    "pgvector_version": "0.8.2",
+    "question_translations": {
+      "count": 18000,
+      "hash": "84859bcad72bdf2d5dcaf4270d82ab97"
+    },
+    "questions": {
+      "count": 9000,
+      "hash": "11dbe4c0ddf794869a20584aa2a3d8cf"
+    },
+    "sign_mappings": {
+      "count": 204,
+      "hash": "24d859a7a3e22f4161cec5c99172480f"
+    }
+  },
+  "equal": {
+    "categories": true,
+    "category_translations": true,
+    "images": false,
+    "missing_images": true,
+    "module_links": true,
+    "modules": true,
+    "pgvector_version": true,
+    "question_translations": true,
+    "questions": true,
+    "sign_mappings": true
+  },
+  "dev_only_migrations": [],
+  "prod_only_migrations": [],
+  "image_files_consistent": true,
+  "image_verification": "1431 matching filename/size/ETag/MIME records; one multipart ETag exception verified by matching downloaded SHA256. No image replacement necessary."
+}
