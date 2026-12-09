@@ -1,0 +1,34 @@
+{
+  "release": "2026-12-08_quiz-exam",
+  "release_stage": "dev_and_prod",
+  "review_status": "user_approved",
+  "source_project": "mvkxafzywzuohnbqjqmo",
+  "allowed_project_refs": [
+    "mvkxafzywzuohnbqjqmo",
+    "pydwxyxvnkytelbapbsk"
+  ],
+  "previous_approved_release": "2026-12-03_v4",
+  "manual_chunks": {
+    "file": "data/releases/2026-12-08_quiz-exam/manual_chunks_embedded.json",
+    "count": 590,
+    "sha256": "b6cd19918d1162ffd8068658b289f2515c31f62cf738989824366e4da07d4454"
+  },
+  "embedding_dimensions": 768,
+  "embedding_model": "@cf/google/embeddinggemma-300m",
+  "sign_mappings": 204,
+  "files": {
+    "sign_to_chunk.json": "2583bd4926362093328b0f7ebd23aea88813ba6bb1e621141eba4068b4472ba7",
+    "manual_chunks_embedded.json": "b6cd19918d1162ffd8068658b289f2515c31f62cf738989824366e4da07d4454",
+    "manual_chunks.json": "ca9531081aef92472a3bf0c7effdfc606c086b48f38a2a35ebec206280d0e869"
+  },
+  "revision_package": "data/rag-quiz-exam-20261208",
+  "migration": "20261208174645_add_rag_quiz_strategies_exam_2026.sql",
+  "migration_sha256": "0205773d73b7991542dfb8c698304c593d4ac36334677cda0f3627441b3b5e8b",
+  "base_568_sha256": "4d6002ae22074f84bb062117403887fdfa96344693e1e219fdedff10cc15f453",
+  "prod_baseline_sha256": "4d6002ae22074f84bb062117403887fdfa96344693e1e219fdedff10cc15f453",
+  "prod_project": "pydwxyxvnkytelbapbsk",
+  "published_at": "2026-12-08T21:04:43.786913+00:00",
+  "dev_prod_corpus_sha256": "fb1f0ec60be7565e3b10f3a0a9c76ef1d47361afc958cc67c61aa504e6701731",
+  "promotion_evidence": "data/rag-quiz-exam-20261208/prod_application.json",
+  "prod_retrieval_evidence": "data/rag-quiz-exam-20261208/prod_retrieval_verification.json"
+}

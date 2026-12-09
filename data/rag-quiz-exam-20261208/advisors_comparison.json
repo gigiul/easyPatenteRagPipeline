@@ -1,0 +1,26 @@
+{
+  "existing_findings_preserved": true,
+  "additional_private_schema_observations": [
+    [
+      "rls_enabled_no_policy",
+      "learning_private",
+      "attempt_questions"
+    ],
+    [
+      "rls_enabled_no_policy",
+      "learning_private",
+      "attempts"
+    ],
+    [
+      "rls_enabled_no_policy",
+      "learning_private",
+      "current_attempt"
+    ],
+    [
+      "rls_enabled_no_policy",
+      "voice_private",
+      "tickets"
+    ]
+  ],
+  "interpretation": "Different advisor response coverage includes four private RLS tables; this data-only migration creates or alters no tables, policies or grants. No new public-schema finding."
+}

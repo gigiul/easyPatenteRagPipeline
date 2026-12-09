@@ -1,0 +1,17 @@
+{
+  "name": "QB_ADDITIONALPANELS_img_35 (1).jpg",
+  "objects": [
+    {
+      "bucket": "easypatente",
+      "size": 16961,
+      "sha256": "41b5c757beba2827672a235e497548bca082950d305497124bfa26955b4f8835"
+    },
+    {
+      "bucket": "easyPatenteProd",
+      "size": 16961,
+      "sha256": "41b5c757beba2827672a235e497548bca082950d305497124bfa26955b4f8835"
+    }
+  ],
+  "identical_bytes": true,
+  "inventory_difference": "multipart ETag differs from ordinary upload ETag; no override required"
+}

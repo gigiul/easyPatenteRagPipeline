@@ -11,6 +11,7 @@ import json
 import os
 import sys
 from pathlib import Path
+from urllib.parse import urlparse
 
 from tqdm import tqdm
 
@@ -67,6 +68,11 @@ def main():
 
     if not url or not key:
         parser.error("Supabase URL o Key mancanti.")
+
+    allowed_targets = manifest.get("allowed_project_refs")
+    if allowed_targets is not None:
+        if not allowed_targets or urlparse(url).hostname not in {ref + ".supabase.co" for ref in allowed_targets}:
+            parser.error("Ambiente non approvato per questa release: nessuna connessione al database. Verificare allowed_project_refs nel manifest.")
 
     from supabase import create_client, Client
 

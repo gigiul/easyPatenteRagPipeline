@@ -1,0 +1,11 @@
+{
+  "release": "2026-12-03_v4",
+  "source_project": "mvkxafzywzuohnbqjqmo",
+  "manual_chunks": {
+    "file": "data/releases/2026-12-03_v4/manual_chunks_embedded.json",
+    "count": 568,
+    "sha256": "fd78ed334c5ef15f92562147c7aca8818d4c3e85fc1e80c81d32de58a159de17"
+  },
+  "embedding_dimensions": 768,
+  "sign_mappings": 204
+}

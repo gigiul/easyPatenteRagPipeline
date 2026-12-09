@@ -166,11 +166,13 @@ Il CSV viene anche stampato a terminale per un rapido copia/incolla.
 - Gli embedding devono usare lo stesso modello di quelli nel resto del sistema
 - L'identificazione segnali avviene nell'Edge Function con VL + few-shot
 
-## Snapshot approvato — v4 del 3 dicembre 2026
+## Snapshot corrente — revisione Dev dell’8 dicembre 2026
 
-La fonte corrente è Dev, con 568 chunk e 204 associazioni dei segnali; i vecchi output da 553 chunk sono conservati come materiale storico e non vanno caricati. Il corpus corrente è in `data/releases/2026-12-03_v4/`.
+Dev e Prod hanno **590 chunk** a 768 dimensioni e 204 associazioni dei segnali, con righe complete del corpus identiche. I 22 inserimenti dell’8 dicembre aggiungono tecniche di lettura dei quiz e procedure per iscrizione, teoria e pratica della patente B, con fonti e verifiche documentate in [data/rag-quiz-exam-20261208/README.md](data/rag-quiz-exam-20261208/README.md).
 
-`data/approved_release.json` fissa file, conteggio, dimensione degli embedding e SHA-256. L’uploader controlla il manifest prima di aprire una connessione al database:
+Lo snapshot corrente è in `data/releases/2026-12-08_quiz-exam/`, approvato dall’utente e verificato in **Dev e Prod**. Il precedente snapshot con suffisso `_dev` conserva la provenienza della fase di revisione. Non usare gli snapshot storici per sovrascrivere il corpus aggiornato.
+
+`data/approved_release.json` fissa file, conteggio, dimensione degli embedding, SHA-256 e ambienti ammessi. L’uploader controlla il manifest e rifiuta destinazioni non autorizzate prima di aprire una connessione al database:
 
 ```sh
 python3 manualUploader/upload_chunks.py --dry-run
@@ -180,7 +182,9 @@ Il parametro `--input` resta disponibile, ma non permette di aggirare il control
 
 Il runtime Edge è gestito in `easyPatente/supabase/functions/`; questo repository è la fonte canonica degli strumenti e degli snapshot offline. Il processo di rilascio conserva separati utenti e cache runtime, e promuove i contenuti da Dev a Prod solo dopo i controlli.
 
-Lo snapshot v4 è stato confrontato con Dev e Prod: 568 righe complete del corpus e 204 associazioni, con gli stessi ID, embedding e metadati. I bundle Edge corrispondenti sono allineati nei due ambienti. La differenza pgvector Dev 0.8.0 / Prod 0.8.2 è accettata e documentata; snapshot e controlli sono raccolti sul branch main.
+La revisione dell’8 dicembre preserva integralmente le 568 righe v4, i relativi ID, embedding e metadati, e le 204 associazioni dei segnali. Dopo la revisione dell’utente, la migrazione additiva è stata applicata e registrata anche in Prod, con backup e rollback di prova. I 19 casi di retrieval Prod passano e restituiscono gli stessi primi cinque chunk di Dev. Nessun bundle Edge o client è stato distribuito per questo intervento. L’allineamento delle altre dieci migrazioni applicative è documentato separatamente nel branch easyPatente `codex/align-dev-prod`. Risultati e hash del corpus sono nel pacchetto della revisione.
+
+L’upgrade successivo dell’istanza Dev a Postgres 17.12 ha allineato anche **pgvector a 0.8.2**, già presente in Prod. Dati e vettori sono rimasti intatti e i 19 casi di retrieval Dev conservano gli stessi primi cinque risultati dopo l’upgrade. L’operazione è infrastrutturale e non aggiunge una migrazione applicativa.
 
 ## Branch e ambienti
 

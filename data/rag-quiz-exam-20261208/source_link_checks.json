@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-12-08",
+  "links": [
+    {
+      "source_id": "umc_pistoia_2026",
+      "url": "https://www.ilportaledellautomobilista.it/gms/dettaglioavviso.downloadallegato%3Adownload/265019/ISTRUZIONI%240020PER%240020CONSEGUIMENTO%240020PATENTE%240020privatisti.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "pdf_magic_verified": true
+    },
+    {
+      "source_id": "umc_massa_2026",
+      "url": "https://www.ilportaledellautomobilista.it/gms/dettaglionormativa.downloadallegato%3Adownload/267001/CONSEGUIMENTI%240020INFO%240020E%240020MODULISTICA%24002011-2026.pdf",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "pdf_magic_verified": true
+    }
+  ],
+  "note": "Verified canonical PDF download links without session identifiers using direct HTTPS; web extractor does not support these encoded download routes."
+}
